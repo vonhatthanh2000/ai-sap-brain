@@ -34,3 +34,15 @@ global-labeling concepts in the SAP LevelUp page. Source:
 Preserved the lesson as a raw source and indexed its implementation-model comparison
 and Travel Provider practice-project architecture in the SAP LevelUp page. Source:
 `wiki/raw/sap-levelup/2026-08-05-managed-unmanaged-travel-provider.md`.
+
+## [2026-08-05] ingest | SAP LevelUp lesson: Managed RAP Interface Views
+
+Preserved the lesson as a raw source and indexed its association, semantic-annotation,
+activation, and frontend-exposure guidance in the SAP LevelUp page. Source:
+`wiki/raw/sap-levelup/2026-08-05-managed-rap-interface-views-bo-hierarchy.md`.
+
+## [2026-08-05] ingest | SAP Semantics Annotations reference
+
+Preserved the source and created a reusable SAP RAP/CDS reference covering the main
+`@Semantics` annotation families and their managed-RAP context. Source:
+`wiki/raw/sap-levelup/2026-08-05-semantics-annotations-top-uses.md`.

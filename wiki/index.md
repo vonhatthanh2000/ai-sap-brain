@@ -14,6 +14,7 @@ agent reviews the proposed diff before it is accepted.
 - [Workspace Profile](pages/workspace-profile.md) — purpose, scope, and routing for this workspace.
 - [Decisions](pages/decisions.md) — durable workspace decisions and rationale.
 - [SAP LevelUp](pages/sap-levelup.md) — SAP RAP learning project and its sourced lesson notes.
+- [SAP Semantics Annotations](pages/sap-semantics.md) — reusable ABAP CDS/RAP reference for semantic field annotations.
 
 ## Wiki Operations
 

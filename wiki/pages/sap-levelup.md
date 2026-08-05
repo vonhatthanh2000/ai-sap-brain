@@ -83,6 +83,29 @@ Source: [raw lesson](../raw/sap-levelup/2026-08-05-search-value-help-global-labe
 
 Source: [raw lesson](../raw/sap-levelup/2026-08-05-managed-unmanaged-travel-provider.md).
 
+### 2026-08-05 — Managed RAP Interface Views and BO Hierarchies
+
+- Association `ON` conditions must include every field of a composite target key. For
+  example, Booking-to-Connection requires both Carrier ID and Connection ID; a Booking
+  Supplement-to-Booking association requires both Travel ID and Booking ID.
+- Currency amounts in CDS view entities must be linked to their currency code with
+  `@Semantics.amount.currencyCode` to avoid activation errors.
+- A supplement-to-text association uses `1..*` cardinality because a supplement can
+  have one text record per language. This differs from typical `1..1` master-data
+  associations.
+- A composition parent and its child’s association-to-parent form a circular activation
+  dependency. Create both first, then activate the hierarchy together with multiple
+  object activation.
+- Associations needed by Fiori must be exposed in the CDS view selection list; merely
+  defining them is insufficient for frontend use of descriptive values.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-05-managed-rap-interface-views-bo-hierarchy.md).
+
+## Reusable References
+
+- [SAP Semantics Annotations](sap-semantics.md) — field semantics for CDS/RAP,
+  including currency, unit, timestamp, user, text, contact, and ETag use cases.
+
 ## Open Questions
 
 - Where daily notes should be stored and in what format.
