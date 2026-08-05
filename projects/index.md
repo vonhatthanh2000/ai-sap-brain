@@ -7,7 +7,8 @@ for later external connections live in the gitignored `projects/local-paths.md`.
 
 ## Connected Projects
 
-No projects connected yet.
+- [SAP LevelUp](SAP-LevelUp.md) — active SAP RAP learning system using daily notes,
+  extracted insights, and spaced-repetition review.
 
 ## Pending Intake
 

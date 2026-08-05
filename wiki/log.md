@@ -9,3 +9,28 @@ Record dated changes to durable wiki knowledge.
 Confirmed the workspace profile from `USER.md`, completed the discovery map, and
 defined page, provenance, ingest, query, and lint conventions. No project-specific or
 personal facts were added to the wiki.
+
+The workspace verification test was completed on 2026-08-04.
+
+## [2026-08-05] ingest | SAP LevelUp lesson: List Reports and Object Pages
+
+Preserved the 2026-08-04 lesson as a raw source and indexed its RAP/Fiori annotation
+concepts in the SAP LevelUp page. Source: `wiki/raw/sap-levelup/2026-08-04-list-reports-object-pages.md`.
+
+## [2026-08-05] ingest | SAP LevelUp lesson: Multiple Entities and Textual Descriptions
+
+Preserved the lesson as a raw source and indexed its CDS entity, association,
+service-exposure, and text-annotation concepts in the SAP LevelUp page. Source:
+`wiki/raw/sap-levelup/2026-08-05-multiple-entities-textual-descriptions.md`.
+
+## [2026-08-05] ingest | SAP LevelUp lesson: Search, Value Help, and Global Labeling
+
+Preserved the lesson as a raw source and indexed its search, F4 value-help, and
+global-labeling concepts in the SAP LevelUp page. Source:
+`wiki/raw/sap-levelup/2026-08-05-search-value-help-global-labeling.md`.
+
+## [2026-08-05] ingest | SAP LevelUp lesson: Managed vs. Unmanaged RAP
+
+Preserved the lesson as a raw source and indexed its implementation-model comparison
+and Travel Provider practice-project architecture in the SAP LevelUp page. Source:
+`wiki/raw/sap-levelup/2026-08-05-managed-unmanaged-travel-provider.md`.
