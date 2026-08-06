@@ -101,6 +101,59 @@ Source: [raw lesson](../raw/sap-levelup/2026-08-05-managed-unmanaged-travel-prov
 
 Source: [raw lesson](../raw/sap-levelup/2026-08-05-managed-rap-interface-views-bo-hierarchy.md).
 
+### 2026-08-06 — Projection CDS Views
+
+- Projection CDS views are the service-specific top layer of a RAP business object.
+  They can expose a role-specific subset of a reusable interface data model.
+- Put UI annotations, value help, calculations, and defaults in the projection layer;
+  it can also add read-only associations for display-only information.
+- A root projection for a transactional RAP application declares `provider contract
+  transactional_query`; child projections inherit the contract and a transactional
+  projection cannot be used as a CDS data source.
+- Base-view annotations generally propagate into a projection, but field aliases break
+  that inheritance and require the annotations to be redefined.
+- Redirect composition relationships to projection entities: parent-to-child uses
+  `redirected to composition child`, and child-to-parent uses `redirected to parent`.
+  Create all related projection shells and activate them together to resolve their
+  circular dependency.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-06-projection-cds-views.md).
+
+### 2026-08-06 — Metadata Extensions (MDEs)
+
+- A Metadata Extension is a separate `.ddlx` repository object for UI-specific CDS
+  annotations. It keeps UI configuration separate from the underlying data model.
+- MDEs improve CDS readability, allow independent UI transports, and support layered
+  extensibility (`#CORE`, localization, industry, partner, and customer layers).
+- The target projection/consumption CDS entity must declare
+  `@Metadata.allowExtensions: true`; a custom app’s MDE commonly uses `#CORE` or
+  `#CUSTOMER` as its layer.
+- Put `@UI` annotations such as `lineItem`, `selectionField`, `facet`, `headerInfo`,
+  and `identification` in the MDE. Keep backend annotations including `@Semantics` and
+  `@ObjectModel.text.element` in the CDS entity.
+- Use grouped, comma-separated annotation syntax in MDEs. Prefer
+  `@EndUserText.label` in the CDS entity for labels that should propagate consistently
+  across filters, list reports, and Object Pages.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-06-metadata-extensions.md).
+
+### 2026-08-06 — Travel Provider Navigation and Transactional UI
+
+- The Travel Provider app uses three navigation levels: Travel List Report → Travel
+  Object Page with Booking table → Booking Object Page with Booking Supplement details.
+- Create an MDE for each entity and use `lineItemReference` facets aimed at `_Booking`
+  and `_BookingSupplement` to render child-record tables and enable this navigation.
+- `@UI.facet`, `@UI.headerInfo`, and relative positions organize Object Pages and list
+  reports. Activate interdependent entities and MDEs together.
+- `@UI.textArrangement: #TEXT_ONLY` shows descriptive text without its technical code.
+  `@ObjectModel` text links and `localized` text handling make identifiers and
+  language-dependent descriptions understandable to the user.
+- Use searchable entities, default search elements, and
+  `@Consumption.valueHelpDefinition` for search and F4 help. Additional binding makes
+  a value help context-aware, such as filtering flights by the selected carrier.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-06-travel-provider-navigation-ui.md).
+
 ## Reusable References
 
 - [SAP Semantics Annotations](sap-semantics.md) — field semantics for CDS/RAP,

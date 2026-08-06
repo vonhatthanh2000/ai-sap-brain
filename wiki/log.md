@@ -46,3 +46,21 @@ activation, and frontend-exposure guidance in the SAP LevelUp page. Source:
 Preserved the source and created a reusable SAP RAP/CDS reference covering the main
 `@Semantics` annotation families and their managed-RAP context. Source:
 `wiki/raw/sap-levelup/2026-08-05-semantics-annotations-top-uses.md`.
+
+## [2026-08-06] ingest | SAP LevelUp lesson: Projection CDS Views
+
+Preserved the lesson as a raw source and indexed its role-specific projection,
+provider-contract, annotation-propagation, and association-redirection guidance in the
+SAP LevelUp page. Source: `wiki/raw/sap-levelup/2026-08-06-projection-cds-views.md`.
+
+## [2026-08-06] ingest | SAP LevelUp lesson: Metadata Extensions
+
+Preserved the lesson as a raw source and indexed its MDE enablement, layering,
+annotation-separation, and labeling guidance in the SAP LevelUp page. Source:
+`wiki/raw/sap-levelup/2026-08-06-metadata-extensions.md`.
+
+## [2026-08-06] ingest | SAP LevelUp lesson: Travel Provider Navigation and UI
+
+Preserved the lesson as a raw source and indexed its three-level navigation, MDE,
+text-arrangement, search, and context-aware value-help guidance in the SAP LevelUp
+page. Source: `wiki/raw/sap-levelup/2026-08-06-travel-provider-navigation-ui.md`.
