@@ -158,6 +158,10 @@ Source: [raw lesson](../raw/sap-levelup/2026-08-06-travel-provider-navigation-ui
 
 - [SAP Semantics Annotations](sap-semantics.md) — field semantics for CDS/RAP,
   including currency, unit, timestamp, user, text, contact, and ETag use cases.
+- [SAP Value Help](sap-value-help.md) — F4 value-help definitions and
+  `additionalBinding` for context-aware filtering.
+- [SAP Behavior Definition Language](sap-bdl.md) — BDL structure, behavior types,
+  strict mode, behavior pools, and mapping guidance.
 
 ## Open Questions
 

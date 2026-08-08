@@ -64,3 +64,15 @@ annotation-separation, and labeling guidance in the SAP LevelUp page. Source:
 Preserved the lesson as a raw source and indexed its three-level navigation, MDE,
 text-arrangement, search, and context-aware value-help guidance in the SAP LevelUp
 page. Source: `wiki/raw/sap-levelup/2026-08-06-travel-provider-navigation-ui.md`.
+
+## [2026-08-07] ingest | SAP Value Help additionalBinding reference
+
+Preserved the quick note and created a reusable reference for passing current business
+object context into a value help with `additionalBinding`. Source:
+`wiki/raw/sap-levelup/2026-08-07-additional-binding.md`.
+
+## [2026-08-07] ingest | SAP Behavior Definition Language reference
+
+Preserved the BDL lesson and created a reusable RAP reference covering behavior types,
+strict mode, behavior pools, hierarchy, mapping, and transactional characteristics.
+Source: `wiki/raw/sap-levelup/2026-08-07-behavior-definition-language.md`.

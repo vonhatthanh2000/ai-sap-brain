@@ -15,6 +15,8 @@ agent reviews the proposed diff before it is accepted.
 - [Decisions](pages/decisions.md) — durable workspace decisions and rationale.
 - [SAP LevelUp](pages/sap-levelup.md) — SAP RAP learning project and its sourced lesson notes.
 - [SAP Semantics Annotations](pages/sap-semantics.md) — reusable ABAP CDS/RAP reference for semantic field annotations.
+- [SAP Value Help](pages/sap-value-help.md) — reusable RAP F4/value-help and context-filtering reference.
+- [SAP Behavior Definition Language](pages/sap-bdl.md) — reusable RAP behavior, implementation, and transaction reference.
 
 ## Wiki Operations
 
