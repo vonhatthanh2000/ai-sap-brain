@@ -76,3 +76,9 @@ object context into a value help with `additionalBinding`. Source:
 Preserved the BDL lesson and created a reusable RAP reference covering behavior types,
 strict mode, behavior pools, hierarchy, mapping, and transactional characteristics.
 Source: `wiki/raw/sap-levelup/2026-08-07-behavior-definition-language.md`.
+
+## [2026-08-08] ingest | SAP Behavior Pools and Derived Data Types
+
+Preserved the lesson and extended SAP LevelUp and the BDL reference with behavior-pool
+phases, modularization, derived data types, and transactional result parameters.
+Source: `wiki/raw/sap-levelup/2026-08-08-behavior-pools-derived-data-types.md`.

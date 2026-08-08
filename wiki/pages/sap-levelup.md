@@ -154,6 +154,25 @@ Source: [raw lesson](../raw/sap-levelup/2026-08-06-metadata-extensions.md).
 
 Source: [raw lesson](../raw/sap-levelup/2026-08-06-travel-provider-navigation-ui.md).
 
+### 2026-08-08 — Behavior Pools and Derived Data Types
+
+- ABAP Behavior Pools (ABP) are the global implementation classes for RAP behavior
+  definitions. The RAP runtime instantiates and calls them; names commonly start with
+  `BP_` or `ZBP_`.
+- Local handler classes implement interaction-phase operations and inherit from
+  `CL_ABAP_BEHAVIOR_HANDLER`; saver classes run during the save sequence and inherit
+  from `CL_ABAP_BEHAVIOR_SAVER`.
+- Keep complex applications modular with separate pools for distinct entities, multiple
+  local handlers where helpful, and auxiliary classes for shared logic.
+- Derived data types are generated from CDS and BDL definitions. They carry entity data
+  plus transactional metadata such as draft state, numbering, temporary IDs, and
+  percent-prefixed components like `%cid` and `%pky`.
+- Handler operations consume derived data through importing parameters and return
+  transactional state through `mapped` (key mappings), `failed` (failed instances), and
+  `reported` (messages).
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-08-behavior-pools-derived-data-types.md).
+
 ## Reusable References
 
 - [SAP Semantics Annotations](sap-semantics.md) — field semantics for CDS/RAP,

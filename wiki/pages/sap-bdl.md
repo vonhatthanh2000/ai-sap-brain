@@ -47,4 +47,18 @@ role-specific subset of the base behavior.
   circular dependency.
 - In ABAP Cloud, use Eclipse’s Feed Reader to inspect runtime errors and dumps.
 
+## Behavior Pools and Derived Data Types
+
+- An ABAP Behavior Pool (ABP) is the global runtime implementation class for a behavior
+  definition. The RAP runtime invokes it; naming commonly uses `BP_` or `ZBP_`.
+- Interaction-phase handler classes inherit from `CL_ABAP_BEHAVIOR_HANDLER`. Save
+  classes inherit from `CL_ABAP_BEHAVIOR_SAVER` and participate in the save sequence.
+- Use separate pools, multiple local handlers, and auxiliary classes to keep entity
+  logic modular and share reusable code.
+- RAP derives operation-specific types from CDS entities and BDL. They combine entity
+  data with transaction context, including draft state, numbering, and temporary IDs.
+- Percent-prefixed components such as `%cid` and `%pky` carry RAP-specific metadata.
+  Handler methods use derived importing parameters and report state with `mapped`,
+  `failed`, and `reported` changing parameters.
+
 Source: [raw lesson](../raw/sap-levelup/2026-08-07-behavior-definition-language.md).
