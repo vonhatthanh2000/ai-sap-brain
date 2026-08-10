@@ -173,6 +173,41 @@ Source: [raw lesson](../raw/sap-levelup/2026-08-06-travel-provider-navigation-ui
 
 Source: [raw lesson](../raw/sap-levelup/2026-08-08-behavior-pools-derived-data-types.md).
 
+### 2026-08-09 — Persistent Mapping, ETags, and RAP Locking
+
+- Managed RAP normally requires a persistent table so the framework can create, update,
+  and delete records. An unmanaged save can instead persist through a BAPI or function
+  module.
+- When CDS field names differ from table fields, a BDEF `mapping for ...` block is
+  required for correct persistence. UUID (`raw 16`) keys let the framework manage
+  numbering; non-UUID keys need robust custom numbering.
+- An ETag is commonly a last-change timestamp. Mark it with
+  `@Semantics.systemDateTime.localInstanceLastChangeAt: true`, declare it as `etag
+  master` in the BDEF, and expose it with `use etag` in the projection BDEF.
+- ETag master entities own their timestamp; a child can use `etag dependent by
+  _AssociationName` to rely on its parent’s ETag.
+- ETags provide optimistic concurrency by detecting a conflict at save time. Lock
+  master/dependent provides pessimistic concurrency by locking an entity when editing
+  starts, preventing concurrent edits.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-09-locking-etags-persistent-mapping.md).
+
+### 2026-08-09 — Pessimistic Locking in a RAP Hierarchy
+
+- Pessimistic locking records an instance in a global lock table. A concurrent update
+  request is rejected until the current update completes and releases its lock.
+- The root entity is the `lock master`. Child entities use `lock dependent by
+  _AssociationName`, delegating their lock to that root.
+- Locking any child locks the complete business-object instance: editing one Booking
+  locks its Travel root and the related Bookings and Supplements.
+- In managed RAP, the framework handles locks. In unmanaged RAP, the developer defines
+  the lock object and implements the locking behavior.
+- Updates, deletes, create-by-association, and actions trigger locking; a Fiori save
+  triggers the modifying EML request. Base BDEF locks are inherited by the projection
+  BDEF and need no duplicate declaration.
+
+Source: [raw lesson](../raw/sap-levelup/2026-08-09-pessimistic-locking-hierarchy.md).
+
 ## Reusable References
 
 - [SAP Semantics Annotations](sap-semantics.md) — field semantics for CDS/RAP,

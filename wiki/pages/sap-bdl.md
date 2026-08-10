@@ -61,4 +61,22 @@ role-specific subset of the base behavior.
   Handler methods use derived importing parameters and report state with `mapped`,
   `failed`, and `reported` changing parameters.
 
+## Persistence, ETags, and Locks
+
+- A managed RAP entity normally declares its persistent table. If CDS and table field
+  names differ, a `mapping for ...` block is required to persist values correctly.
+- UUID (`raw 16`) keys allow framework-managed numbering; alternative keys require
+  custom numbering that prevents duplicates.
+- A timestamp marked with
+  `@Semantics.systemDateTime.localInstanceLastChangeAt: true` can be the `etag master`
+  field. Expose the behavior in a projection BDEF with `use etag`.
+- A root commonly owns the ETag; child entities can use `etag dependent by
+  _AssociationName`.
+- ETags use optimistic concurrency: conflicts are detected when saving. `lock master`
+  and `lock dependent by` use pessimistic locking to prevent competing edit sessions.
+- A child operation delegates its lock to the root lock master, so one child edit locks
+  the whole business-object instance. Managed RAP handles this automatically; unmanaged
+  RAP requires an explicit lock object and implementation. These lock characteristics
+  are inherited by the projection behavior definition.
+
 Source: [raw lesson](../raw/sap-levelup/2026-08-07-behavior-definition-language.md).

@@ -82,3 +82,15 @@ Source: `wiki/raw/sap-levelup/2026-08-07-behavior-definition-language.md`.
 Preserved the lesson and extended SAP LevelUp and the BDL reference with behavior-pool
 phases, modularization, derived data types, and transactional result parameters.
 Source: `wiki/raw/sap-levelup/2026-08-08-behavior-pools-derived-data-types.md`.
+
+## [2026-08-09] ingest | SAP RAP locking and ETags
+
+Preserved the lesson and extended SAP LevelUp and the BDL reference with persistent
+mapping, numbering, ETag ownership, and pessimistic locking guidance. Source:
+`wiki/raw/sap-levelup/2026-08-09-locking-etags-persistent-mapping.md`.
+
+## [2026-08-09] ingest | SAP RAP pessimistic locking lifecycle
+
+Preserved the lesson and extended SAP LevelUp and the BDL reference with lock-table,
+hierarchy, trigger, scenario, and projection-inheritance guidance. Source:
+`wiki/raw/sap-levelup/2026-08-09-pessimistic-locking-hierarchy.md`.
